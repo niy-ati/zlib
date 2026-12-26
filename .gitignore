@@ -1,0 +1,9 @@
+.dub/
+*.o
+*.obj
+*-example
+*.exe
+*.pdb
+*.lst
+*_out.txt
+zlib_roundtrip
